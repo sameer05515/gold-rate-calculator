@@ -1,0 +1,13 @@
+{
+  "name": "gold-rate-calculator",
+  "version": "1.0.0",
+  "description": "Calculate effective rupees based on gold prices",
+  "scripts": {
+    "start": "http-server -p 8080 -o",
+    "serve": "http-server -p 8080"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
+
